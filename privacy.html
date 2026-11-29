@@ -58,60 +58,79 @@
 <div class="wrap">
   <a class="back" href="index.html">← Readr</a>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: July 2026</p>
+  <p class="updated">Last updated: November 2026</p>
 
-  <p>Readr is a local-first ebook reader. This policy is short because the app
-  is built not to collect anything.</p>
+  <p>Readr is a local-first ebook reader. Your library stays on your device.
+  This policy explains local storage, optional model downloads and the
+  third-party services you choose to connect.</p>
 
   <h2>What Readr collects</h2>
-  <p><strong>Nothing.</strong> Readr has no analytics, telemetry, or
-  crash-reporting code, no accounts, and no server of its own. The app never
-  phones home. Readr is open source (MIT) — you can verify this in the code at
+  <p>Readr has no user accounts or server of its own. It does not
+  automatically upload usage analytics or crash reports. Diagnostic logs
+  stay on the device unless you choose to share a report. Readr is open
+  source (MIT); inspect the code at
   <a href="https://github.com/readr-ai/readr">github.com/readr-ai/readr</a>.</p>
 
   <h2>Where your data lives</h2>
   <ul>
     <li><strong>Books, highlights, notes, and reading positions</strong> are
-    stored only on your device, in the app's own storage. Deleting the app
-    deletes them.</li>
-    <li><strong>API keys</strong> you paste in are stored only in the system
-    <strong>Keychain</strong> on your device — never in preference files,
-    logs, or any server.</li>
+    stored in the app's storage on your device. Exports and operating-system
+    backups are controlled by your choices and device settings.</li>
+    <li><strong>Provider credentials</strong> are stored in the Apple
+    <strong>Keychain</strong> or encrypted locally using an
+    <strong>Android Keystore</strong>-protected key. Readr does not put
+    plaintext credentials in logs or send them to a Readr server. They are
+    used to authenticate directly with the provider you select.</li>
   </ul>
 
   <h2>When data leaves your device</h2>
-  <p>Only when you explicitly connect a cloud AI provider and ask it
-  something:</p>
+  <p>Network access depends on the features you choose:</p>
   <ul>
-    <li>If you add an <strong>Anthropic</strong> or <strong>OpenAI</strong>
-    API key and ask the book a question (or compose an article), the relevant
-    book text, your highlights, and your question are sent <strong>directly to
-    that provider</strong> using your own key. Readr does not proxy, inspect,
-    or retain this traffic. The provider's own privacy policy governs that
-    data (<a href="https://www.anthropic.com/legal/privacy">Anthropic</a>,
-    <a href="https://openai.com/policies/privacy-policy">OpenAI</a>).</li>
-    <li>In <strong>local model</strong> mode (Ollama on your Mac), requests go
-    only to the local Ollama server on your machine. Readr's test suite
-    asserts this path makes zero network calls.</li>
-    <li>If no AI provider is connected, Readr makes no network requests at
-    all.</li>
+    <li><strong>Cloud AI:</strong> when you connect Anthropic, OpenAI or
+    OpenRouter, setup may contact that provider to validate credentials.
+    Opening AI provider settings can also retrieve OpenRouter's public model
+    catalogue before you connect an account. Asking a question or composing an article
+    sends your request and the relevant book text or highlights directly
+    to the selected provider, using your credentials. Readr does not proxy
+    these requests. The provider's own privacy policy applies
+    (<a href="https://www.anthropic.com/legal/privacy">Anthropic</a>,
+    <a href="https://openai.com/policies/privacy-policy">OpenAI</a>,
+    <a href="https://openrouter.ai/privacy">OpenRouter</a>).</li>
+    <li><strong>Voice and model downloads:</strong> installing narration
+    voices or a downloaded AI model contacts the model host and its download
+    network, including GitHub or Hugging Face depending on the platform.
+    These requests download model files, not your books. Like other web
+    downloads, the host receives connection information such as your IP
+    address. Narration and OCR run locally once required assets are installed.</li>
+    <li><strong>On-device AI:</strong> downloaded Qwen inference uses verified
+    local files. Platform-provided models and their provisioning are managed
+    by the operating system. Availability depends on device and settings.</li>
+    <li><strong>Ollama:</strong> on Mac, requests go to the local Ollama server
+    on the same machine. No cloud provider receives that context.</li>
+    <li><strong>Sharing and support:</strong> exporting a book excerpt, notes
+    or a diagnostic report uses the destination you choose. Opening a support
+    link uses your browser. These are user-initiated actions.</li>
   </ul>
 
   <h2>Your choices</h2>
   <ul>
-    <li>Use Readr with no AI provider: everything works offline except
-    ask-the-book and article composition.</li>
+    <li>Read without an AI provider. Download narration voices once before
+    offline listening. Local OCR needs no cloud provider.</li>
+    <li>On compatible hardware, choose on-device AI after model setup instead
+    of sending questions and book context to a cloud provider.</li>
     <li>Disconnect a provider at any time in <strong>Settings → AI
-    Providers</strong>; this removes the key from the Keychain.</li>
+    Providers</strong>; this removes its saved local credentials. Downloaded
+    models can be removed from the model controls.</li>
   </ul>
 
   <h2>Children's privacy</h2>
-  <p>Readr collects no data from anyone, including children.</p>
+  <p>Readr does not operate accounts or collect personal data from children.
+  Optional third-party AI services have their own terms and privacy policies.</p>
 
   <h2>Changes</h2>
   <p>If this policy ever changes, the update will appear in the repository's
-  git history and on this page. Since the app collects nothing, changes would
-  only ever describe new user-initiated features.</p>
+  git history and on this page. Check this page when you choose new optional
+  services or download features.</p>
 
   <h2>Contact</h2>
   <p>Questions: open an issue at
