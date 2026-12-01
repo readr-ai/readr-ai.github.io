@@ -341,7 +341,7 @@
   .close .lede { margin: 16px auto 0; }
   .fineprint { margin-top: 18px; font-family: var(--sans); font-size: 0.8rem; color: var(--ink-faint); }
   .alt-links { margin-top: 26px; font-family: var(--sans); font-size: 0.85rem; color: var(--ink-soft); }
-  .product-hunt { margin-top: 26px; }
+  .product-hunt { margin: 0; padding-top: 20px; text-align: center; }
   .product-hunt a { display: inline-block; max-width: 100%; }
   .product-hunt img { display: block; max-width: 100%; height: auto; }
   @media (max-width: 700px) { .close { padding: 56px 0; } }
@@ -369,6 +369,11 @@
     <div class="scrim"></div>
   </div>
   <div class="wrap">
+    <p class="product-hunt">
+      <a href="https://www.producthunt.com/products/readr-3/launches/readr-3" target="_blank" rel="noopener noreferrer" title="Readr’s original launch ranked #10 on Product Hunt">
+        <img src="assets/product-hunt-top-10.svg" alt="Readr — #10 Product of the Day on Product Hunt" width="280" height="64" decoding="async">
+      </a>
+    </p>
     <nav class="site" aria-label="Main">
       <a class="wordmark" href="#">Readr</a>
       <div class="nav-links">
@@ -608,7 +613,6 @@
   <section class="leaf" id="android">
     <p class="eyebrow">Now on Android</p>
     <h2>Your books, on your Android phone.</h2>
-    <p class="lede">Open DRM-free EPUB, PDF, plain-text and Markdown files. Read, highlight and keep notes, or press Listen for Kokoro narration in English. PDF scans can be recognized locally; results and reading order depend on the scan and layout. These are actual Android emulator screenshots from the 3.4 release candidate.</p>
     <div class="real-shots">
       <figure>
         <img src="assets/screenshots/android-library.png" alt="Readr Android library with the included Alice's Adventures in Wonderland book" loading="lazy" width="1080" height="1920">
@@ -634,11 +638,6 @@
       <a class="btn ghost" href="https://github.com/readr-ai/readr/releases/latest" data-mac-download>Download for macOS</a>
     </p>
     <p class="fineprint">Reads DRM-free EPUBs, PDFs and Markdown. Bring your own AI key, or skip it and just read. The Mac build needs Apple silicon.</p>
-    <p class="product-hunt">
-      <a href="https://www.producthunt.com/products/readr-3?launch=readr-4&amp;embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-readr-4" target="_blank" rel="noopener noreferrer">
-        <img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1337513&amp;theme=light" alt="Readr — Your books, now on Android. Read, listen and ask. | Product Hunt" width="250" height="54" loading="lazy" referrerpolicy="no-referrer">
-      </a>
-    </p>
     <p class="alt-links"><a href="https://github.com/readr-ai/readr">GitHub</a> · <a href="privacy.html">Privacy</a></p>
   </section>
 

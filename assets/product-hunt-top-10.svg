@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="64" viewBox="0 0 280 64" role="img" aria-labelledby="title description">
+  <title id="title">Readr — #10 Product of the Day on Product Hunt</title>
+  <desc id="description">Rank achieved by Readr’s original Product Hunt launch.</desc>
+  <rect x="0.5" y="0.5" width="279" height="63" rx="11.5" fill="#fff" stroke="#ff6154"/>
+  <circle cx="30" cy="32" r="19" fill="#ff6154"/>
+  <path d="M24 21h9a8 8 0 0 1 0 16h-4v8h-5zm5 5v6h4a3 3 0 0 0 0-6z" fill="#fff" fill-rule="evenodd"/>
+  <g fill="#d94d42" font-family="Arial, Helvetica, sans-serif">
+    <text x="61" y="24" font-size="10" font-weight="700" letter-spacing="1.2">PRODUCT HUNT</text>
+    <text x="61" y="45" font-size="16" font-weight="700">#10 Product of the Day</text>
+  </g>
+</svg>
